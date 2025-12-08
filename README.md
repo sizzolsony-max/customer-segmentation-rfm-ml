@@ -94,29 +94,18 @@ The project generates:
 
 ## 🌐 Repository & Deployment (optional)
 
-If deployed to GitHub or dashboard later, add links here:
 
-```md
 🔗 GitHub Repository: https://github.com/sizzolsony-max/customer-segmentation-rfm-ml
 🔗 Dashboard / Web App (if deployed): https://customer-segmentation-rfm-ml-44ndlowgu9zehy2hxv2mgu.streamlit.app
 ```
 
 ---
 
-## 💡 Future Improvements
-
-🔹 Convert to Streamlit interactive dashboard  
-🔹 Automate segmentation on Firebase / MySQL customer data  
-🔹 Integrate marketing campaign recommendations  
-🔹 Add time-series prediction for future spending
-
----
-
 ## 👨‍💻 Author
 
-**Your Name — Data Analyst & Python Developer**  
+Sijol soni sahoo — Data Analyst & Python Developer**  
 📍 Passionate about Data Science, Machine Learning & Business Analytics
 
 ---
 
-⭐ If you like this project, don’t forget to star the repository!
+
