@@ -88,16 +88,14 @@ The project generates:
 - **Customer distribution by cluster**
 - **Scatter plot of Monetary vs Frequency vs Recency**
 
-(Upload images here if available.)
-
 ---
 
-## 🌐 Repository & Deployment (optional)
+## 🌐 Repository & Deployment 
 
 
 🔗 GitHub Repository: https://github.com/sizzolsony-max/customer-segmentation-rfm-ml
 
-🔗 Dashboard / Web App (if deployed): https://customer-segmentation-rfm-ml-44ndlowgu9zehy2hxv2mgu.streamlit.app
+🔗 Dashboard / Web App : https://customer-segmentation-rfm-ml-44ndlowgu9zehy2hxv2mgu.streamlit.app
 ```
 
 ---
