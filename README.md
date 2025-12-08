@@ -98,13 +98,12 @@ The project generates:
 🔗 Dashboard / Web App : https://customer-segmentation-rfm-ml-44ndlowgu9zehy2hxv2mgu.streamlit.app
 ```
 
----
 
 ## 👨‍💻 Author
 
 Sijol soni sahoo — Data Analyst & Python Developer**  
-📍 Passionate about Data Science, Machine Learning & Business Analytics
+📍 Passionate about Software Developement,Data Science, Machine Learning & Business Analytics
 
----
+
 
 
